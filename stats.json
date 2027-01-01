@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-01T16:36:12.058Z",
+  "problems": {
+    "majority-element-i": {
+      "slug": "majority-element-i",
+      "title": "Majority Element-I",
+      "url": "https://takeuforward.org/practice/dsa/majority-element-i",
+      "problemId": "22",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Core",
+      "companies": [
+        "Accenture",
+        "Adobe",
+        "Airbnb",
+        "Amazon",
+        "American Express",
+        "Apple",
+        "Atlassian",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Capital One",
+        "Cisco",
+        "Citadel",
+        "Coforge",
+        "Cognizant",
+        "D. E. Shaw",
+        "Databricks",
+        "DoorDash",
+        "EBay",
+        "Flipkart"
+      ],
+      "firstSolved": "2027-01-01",
+      "lastSolved": "2027-01-01",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "yellow",
+      "notes": {
+        "approach": "",
+        "time": "O(N)+O(N)",
+        "space": "O(1)"
+      },
+      "submissions": [
+        {
+          "id": "2139037973094248448",
+          "date": "2027-01-01",
+          "language": "cpp",
+          "time": "0.151",
+          "memory": "200.37 KiB",
+          "passed": 197,
+          "total": 197,
+          "attempts": 2,
+          "minutesSpent": 536
+        }
+      ]
+    }
+  }
+}
