@@ -1,29 +1,29 @@
 // Maximum Product Subarray in an Array
 // https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array
 // Topic: Arrays · FAQs(Hard) · Core
-// Accepted: 2027-01-01 · 0.431 · 200.38 KiB
-// Complexity: time O(N²), space O(1)
+// Accepted: 2027-01-01 · 0.009 · 200.45 KiB
+// Complexity: time O(N), space O(1)
 
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        // better approach
-
+        // optimal approach
         int n = nums.size();
-        int result = nums[0];
+
+        int ans = INT_MIN;
+
+        int prefix = 1, suffix = 1;
 
         for (int i = 0; i < n; i++) {
-            int p = nums[i];
+            if (prefix == 0) prefix = 1;
+            if (suffix == 0) suffix = 1;
 
-            for (int j = i + 1; j < n; j++) {
-                result = max(result, p);
+            prefix *= nums[i];
+            suffix *= nums[n-i-1];
 
-                p *= nums[j];
-            }
-
-            result = max(result, p);
+            ans = max(ans, max(prefix, suffix));
         }
 
-        return result;
+        return ans;
     }
 };

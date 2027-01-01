@@ -13,11 +13,11 @@
 
 ## My approach
 
-Better approach to solve this.
+Optimal approach to solve this.
 
 ## Complexity
 
-- Time: O(N²)
+- Time: O(N)
 - Space: O(1)
 
 ## Revision plan
@@ -30,6 +30,7 @@ Better approach to solve this.
 
 | Date | Language | Time | Memory | Tests | Attempts | Minutes |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | C++ | 0.009 | 200.45 KiB | 119/119 | 3 | 595 |
 | 2027-01-01 | C++ | 0.431 | 200.38 KiB | 119/119 | 2 | 589 |
 
 ## Problem
