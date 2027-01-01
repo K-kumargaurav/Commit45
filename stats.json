@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T16:36:12.058Z",
+  "updatedAt": "2027-01-01T16:47:02.871Z",
   "problems": {
     "majority-element-i": {
       "slug": "majority-element-i",
@@ -54,6 +54,60 @@
           "total": 197,
           "attempts": 2,
           "minutesSpent": 536
+        }
+      ]
+    },
+    "kadane's-algorithm": {
+      "slug": "kadane's-algorithm",
+      "title": "Kadane's Algorithm",
+      "url": "https://takeuforward.org/practice/dsa/kadane's-algorithm",
+      "problemId": "29",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Core",
+      "companies": [
+        "Accenture",
+        "Adobe",
+        "Airbnb",
+        "Amazon",
+        "American Express",
+        "Apple",
+        "Atlassian",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Capital One",
+        "Cisco",
+        "Citadel",
+        "Coforge",
+        "Cognizant",
+        "D. E. Shaw",
+        "Databricks",
+        "DoorDash",
+        "EBay",
+        "Flipkart"
+      ],
+      "firstSolved": "2027-01-01",
+      "lastSolved": "2027-01-01",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "yellow",
+      "notes": {
+        "approach": "",
+        "time": "O(N)",
+        "space": "O(1)"
+      },
+      "submissions": [
+        {
+          "id": "2139040707021287424",
+          "date": "2027-01-01",
+          "language": "cpp",
+          "time": "0.030",
+          "memory": "200.47 KiB",
+          "passed": 121,
+          "total": 121,
+          "attempts": 2
         }
       ]
     }
