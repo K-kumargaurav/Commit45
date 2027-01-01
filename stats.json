@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:37:27.815Z",
+  "updatedAt": "2027-01-01T18:39:19.711Z",
   "problems": {
     "majority-element-i": {
       "slug": "majority-element-i",
@@ -240,6 +240,60 @@
           "total": 119,
           "attempts": 2,
           "minutesSpent": 589
+        }
+      ]
+    },
+    "sort-an-array-of-0's-1's-and-2's": {
+      "slug": "sort-an-array-of-0's-1's-and-2's",
+      "title": "Sort an array of 0's 1's and 2's",
+      "url": "https://takeuforward.org/practice/dsa/sort-an-array-of-0's-1's-and-2's",
+      "problemId": "36",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Core",
+      "companies": [
+        "Adobe",
+        "Amazon",
+        "Apple",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Cisco",
+        "Coforge",
+        "DoorDash",
+        "EBay",
+        "Flipkart",
+        "Goldman Sachs",
+        "Google",
+        "Hexaware Technologies",
+        "IBM",
+        "Infosys",
+        "Intuit",
+        "L",
+        "LinkedIn",
+        "Meta"
+      ],
+      "firstSolved": "2027-01-02",
+      "lastSolved": "2027-01-02",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "green",
+      "notes": {
+        "approach": "Brute force method.",
+        "time": "O(N*logN)",
+        "space": "O(1)"
+      },
+      "submissions": [
+        {
+          "id": "2139068961329426432",
+          "date": "2027-01-02",
+          "language": "cpp",
+          "time": "0.072",
+          "memory": "203.74 KiB",
+          "passed": 117,
+          "total": 117,
+          "attempts": 1
         }
       ]
     }
