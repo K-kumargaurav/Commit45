@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:46:46.145Z",
+  "updatedAt": "2027-01-01T18:56:14.062Z",
   "problems": {
     "majority-element-i": {
       "slug": "majority-element-i",
@@ -280,11 +280,21 @@
       ],
       "confidence": "green",
       "notes": {
-        "approach": "Better approach.",
-        "time": "O(2N)",
+        "approach": "This is the optimal approach to solve this question.",
+        "time": "O(N)",
         "space": "O(1)"
       },
       "submissions": [
+        {
+          "id": "2139073216413085696",
+          "date": "2027-01-02",
+          "language": "cpp",
+          "time": "0.033",
+          "memory": "200.68 KiB",
+          "passed": 117,
+          "total": 117,
+          "attempts": 3
+        },
         {
           "id": "2139070831800266752",
           "date": "2027-01-02",
