@@ -4,11 +4,12 @@ Solutions to takeUforward problems, pushed automatically when accepted. Updated 
 
 | Solved | Basic | Core | Pro | Topics | Active days | Streak |
 | --- | --- | --- | --- | --- | --- | --- |
-| **5** | 0 | 5 | 0 | 1 | 2 | 2 |
+| **6** | 0 | 6 | 0 | 1 | 2 | 2 |
 
 ## Recently solved
 
 - 2027-01-02: [Sort an array of 0's 1's and 2's](./03-Arrays/sort-an-array-of-0-s-1-s-and-2-s) · Arrays
+- 2027-01-02: [3 Sum](./03-Arrays/3-sum) · Arrays
 - 2027-01-01: [Majority Element-I](./03-Arrays/majority-element-i) · Arrays
 - 2027-01-01: [Kadane's Algorithm](./03-Arrays/kadane-s-algorithm) · Arrays
 - 2027-01-01: [Majority Element-II](./03-Arrays/majority-element-ii) · Arrays
@@ -16,10 +17,11 @@ Solutions to takeUforward problems, pushed automatically when accepted. Updated 
 
 ## By topic
 
-### Arrays (5)
+### Arrays (6)
 
 | Problem | Level | Languages | Solved | Confidence |
 | --- | --- | --- | --- | --- |
+| [3 Sum](./03-Arrays/3-sum) | Core | C++ | 2027-01-02 | Shaky |
 | [Kadane's Algorithm](./03-Arrays/kadane-s-algorithm) | Core | C++ | 2027-01-01 | Shaky |
 | [Majority Element-I](./03-Arrays/majority-element-i) | Core | C++ | 2027-01-01 | Shaky |
 | [Majority Element-II](./03-Arrays/majority-element-ii) | Core | C++ | 2027-01-01 | Needed help |

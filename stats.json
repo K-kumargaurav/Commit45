@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:56:14.062Z",
+  "updatedAt": "2027-01-01T19:52:43.905Z",
   "problems": {
     "majority-element-i": {
       "slug": "majority-element-i",
@@ -314,6 +314,61 @@
           "passed": 117,
           "total": 117,
           "attempts": 1
+        }
+      ]
+    },
+    "3-sum": {
+      "slug": "3-sum",
+      "title": "3 Sum",
+      "url": "https://takeuforward.org/practice/dsa/3-sum",
+      "problemId": "27",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Core",
+      "companies": [
+        "Adobe",
+        "Amazon",
+        "Apple",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Cisco",
+        "Coforge",
+        "DoorDash",
+        "EBay",
+        "Flipkart",
+        "Goldman Sachs",
+        "Google",
+        "Hexaware Technologies",
+        "IBM",
+        "Infosys",
+        "Intuit",
+        "L",
+        "LinkedIn",
+        "Meta"
+      ],
+      "firstSolved": "2027-01-02",
+      "lastSolved": "2027-01-02",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "yellow",
+      "notes": {
+        "approach": "The optimised method to solve 3 sum.",
+        "time": "O(N*logN + N²)",
+        "space": "O(No. of triplets)"
+      },
+      "submissions": [
+        {
+          "id": "2139087428023660544",
+          "date": "2027-01-02",
+          "language": "cpp",
+          "time": "1.267",
+          "memory": "216.08 KiB",
+          "passed": 128,
+          "total": 128,
+          "attempts": 3,
+          "minutesSpent": 56
         }
       ]
     }
