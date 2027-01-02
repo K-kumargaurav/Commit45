@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:52:43.905Z",
+  "updatedAt": "2027-01-02T12:35:36.678Z",
   "problems": {
     "majority-element-i": {
       "slug": "majority-element-i",
@@ -369,6 +369,60 @@
           "total": 128,
           "attempts": 3,
           "minutesSpent": 56
+        }
+      ]
+    },
+    "next-permutation": {
+      "slug": "next-permutation",
+      "title": "Next Permutation",
+      "url": "https://takeuforward.org/practice/dsa/next-permutation",
+      "problemId": "31",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Core",
+      "companies": [
+        "Accenture",
+        "Adobe",
+        "Airbnb",
+        "Amazon",
+        "American Express",
+        "Apple",
+        "Atlassian",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Capital One",
+        "Cisco",
+        "Citadel",
+        "Coforge",
+        "Cognizant",
+        "D. E. Shaw",
+        "DoorDash",
+        "EBay",
+        "Flipkart",
+        "Goldman Sachs"
+      ],
+      "firstSolved": "2027-01-02",
+      "lastSolved": "2027-01-02",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "yellow",
+      "notes": {
+        "approach": "This is the optimal approach.",
+        "time": "O(N)",
+        "space": "O(1)"
+      },
+      "submissions": [
+        {
+          "id": "2139339818782076928",
+          "date": "2027-01-02",
+          "language": "cpp",
+          "time": "0.012",
+          "memory": "202.01 KiB",
+          "passed": 315,
+          "total": 315,
+          "attempts": 2
         }
       ]
     }
