@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:35:36.678Z",
+  "updatedAt": "2027-01-02T13:52:05.633Z",
   "problems": {
     "majority-element-i": {
       "slug": "majority-element-i",
@@ -423,6 +423,61 @@
           "passed": 315,
           "total": 315,
           "attempts": 2
+        }
+      ]
+    },
+    "4-sum": {
+      "slug": "4-sum",
+      "title": "4 Sum",
+      "url": "https://takeuforward.org/practice/dsa/4-sum",
+      "problemId": "28",
+      "topic": "Arrays",
+      "section": "FAQs(Medium)",
+      "level": "Pro",
+      "companies": [
+        "Accenture",
+        "Adobe",
+        "Airbnb",
+        "Amazon",
+        "American Express",
+        "Apple",
+        "Atlassian",
+        "Bloomberg",
+        "BrowserStack",
+        "Capgemini",
+        "Capital One",
+        "Cisco",
+        "Citadel",
+        "Coforge",
+        "Cognizant",
+        "D. E. Shaw",
+        "EBay",
+        "Flipkart",
+        "Goldman Sachs",
+        "Google"
+      ],
+      "firstSolved": "2027-01-02",
+      "lastSolved": "2027-01-02",
+      "languages": [
+        "cpp"
+      ],
+      "confidence": "yellow",
+      "notes": {
+        "approach": "optimal approach.",
+        "time": "O(N³)",
+        "space": "O(No. of quadruplets)"
+      },
+      "submissions": [
+        {
+          "id": "2139359060617244672",
+          "date": "2027-01-02",
+          "language": "cpp",
+          "time": "0.490",
+          "memory": "216.37 KiB",
+          "passed": 70,
+          "total": 70,
+          "attempts": 2,
+          "minutesSpent": 75
         }
       ]
     }
